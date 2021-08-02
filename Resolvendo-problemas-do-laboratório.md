@@ -18,7 +18,7 @@ Após escolher um problema para resolver da página:
 
 No repositório do problema clique em *Code*, depois em *Download ZIP*.
 
-![img](imgs/1-download-zip.png)
+![img](https://raw.githubusercontent.com/LaboratorioIPythonFURG/wiki/master/imgs/1-download-zip.png)
 
 ### git clone
 
